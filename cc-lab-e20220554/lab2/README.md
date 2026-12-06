@@ -4,7 +4,7 @@ Copy this template to `cc-lab-YOUR_ID/lab2/README.md` in your own repository. Fo
 
 - **Student name: PHOLL CHANPHAYUK**
 - **Student ID: e20220554**
-- **Learner Lab user name: PHOLL CHANPHAYUK**
+- **Learner Lab user name: PHOLL_CHANPHAYUK**
 - **Date completed: 30-Oct-2026**
 
 ---

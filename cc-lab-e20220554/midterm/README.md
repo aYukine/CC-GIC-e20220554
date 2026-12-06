@@ -2,7 +2,7 @@
 
 - **Student name: PHOLL CHANPHAYUK**
 - **Student ID: e20220554**
-- **Learner Lab user name: PHOLL CHANPHAYUK**
+- **Learner Lab user name: PHOLL_CHANPHAYUK**
 - **Elastic IP address: 32.199.50.133**
 - **Date completed: 04-12-2026**
 

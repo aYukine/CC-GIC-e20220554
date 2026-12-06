@@ -4,7 +4,7 @@ Copy this template to `cc-lab-YOUR_ID/lab5/README.md` in your student repository
 
 - **Student name: PHOLL CHANPHAYUK**
 - **Student ID e20220554:**
-- **Learner Lab user name: PHOLL CHANPHAYUK**
+- **Learner Lab user name: PHOLL_CHANPHAYUK**
 - **Date completed: 30-11-2026**
 
 Make sure resource names, statuses and endpoints are readable in every screenshot. Never show your database passwords or the AWS access key, secret key or session token.
